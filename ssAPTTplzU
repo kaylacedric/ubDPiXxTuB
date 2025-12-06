@@ -1,0 +1,13 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+random_color = random.choice(colors)
+
+if random_color == 'red':
+    print("The color is red")
+elif random_color == 'blue':
+    print("The color is blue")
+else:
+    print("The color is not red or blue")
+```
